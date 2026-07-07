@@ -1,0 +1,9 @@
+customer_id,customer_name,email,phone,city,state,created_date
+C001,rahul sharma,rahul.sharma@email.com,9876543210,Dallas,TX,2024-01-10
+C002,priya reddy,priya.reddy@email.com,9876543211,Austin,TX,2024-01-15
+C003,arjun mehta,arjun.mehta@email.com,9876543212,Chicago,IL,2024-02-01
+C004,sneha patel,sneha.patel@email.com,9876543213,Charlotte,NC,2024-02-05
+C005,vikram singh,vikram.singh@email.com,9876543214,Atlanta,GA,2024-02-10
+C006,neha kapoor,neha.kapoor@email.com,9876543215,Houston,TX,2024-03-01
+C007,kiran kumar,kiran.kumar@email.com,9876543216,Seattle,WA,2024-03-08
+C008,ananya rao,ananya.rao@email.com,9876543217,Boston,MA,2024-03-15

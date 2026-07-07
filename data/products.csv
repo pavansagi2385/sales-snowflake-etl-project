@@ -1,0 +1,9 @@
+product_id,product_name,category,price,created_date
+P001,Laptop,Electronics,950.00,2024-01-01
+P002,Wireless Mouse,Electronics,25.00,2024-01-01
+P003,Office Chair,Furniture,180.00,2024-01-05
+P004,Standing Desk,Furniture,420.00,2024-01-08
+P005,Notebook,Stationery,5.00,2024-01-10
+P006,Pen Set,Stationery,12.00,2024-01-10
+P007,Monitor,Electronics,250.00,2024-01-15
+P008,Keyboard,Electronics,45.00,2024-01-15
